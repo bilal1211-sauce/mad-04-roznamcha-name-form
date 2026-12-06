@@ -47,15 +47,17 @@ flutter test
 
 There are 23 tests in four files. On the untouched starter, 15 pass and 8 fail. The 15 that pass check given code, week 3's welcome screen among it. The failing tests are expected. GitHub Actions runs the same tests on every push, so it shows a red cross until you finish. When all six TODOs are done, the last line says `All tests passed!`
 
-## My screenshot
+## My screenshots
 
-![The home screen greeting me on my phone](screenshot.png)
+### Mobile App (Home Screen)
+![The home screen greeting me on my phone](screenshot1.png)
 
-Replace this picture with your own. Take a screenshot of the home screen greeting you by your own name on your phone, name it `screenshot.png`, and put it in the top folder of this repository, next to this README.
+### Flutter Test Results
+![All Flutter tests passing](screenshot.png)
 
 ## AI note
 
-Replace this line with one sentence that says what you asked AI, or write "I didn't use AI".
+I asked AI to explain the project structure, code flow, and Flutter concepts (`setState`, `dispose`, and `Form` validation) so I could understand and complete the TODOs myself.
 
 ## Next weeks
 

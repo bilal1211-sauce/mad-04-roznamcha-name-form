@@ -79,10 +79,7 @@ class WelcomeScreen extends StatelessWidget {
                 children: [
                   Expanded(
                     child: FilledButton(
-                      // TODO 1: Replace the empty function with `onGetStarted`,
-                      // the callback this screen was given. A tap then reaches
-                      // app_flow.dart.
-                      onPressed: () {},
+                      onPressed: onGetStarted,
                       child: const Text('Get started'),
                     ),
                   ),
